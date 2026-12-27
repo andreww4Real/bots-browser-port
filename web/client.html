@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BOTS — Play Online</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23161822'/%3E%3Ctext x='16' y='23' font-family='Arial,sans-serif' font-weight='bold' font-size='20' text-anchor='middle' fill='%23e58d2e'%3EB%3C/text%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="/assets/ui/ui_firstsplash.png" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/ui/acclaim_logo.png" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/ui/nhn_logo.png" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/ui/nlog_logo.png" fetchpriority="high">
+  <link rel="stylesheet" href="/src/client.css">
+  <script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.js","three/addons/":"/vendor/three/examples/jsm/"}}</script>
+</head>
+<body>
+  <main id="game-shell" aria-label="BOTS game client">
+    <div id="game-position"><div id="game" class="stage" aria-label="Original 800 by 600 game interface"><div class="boot-splash" aria-label="Loading BOTS"><img src="/assets/ui/ui_firstsplash.png" alt="BOTS Loading" width="200" height="120" style="left:300px;top:240px"><img src="/assets/ui/acclaim_logo.png" alt="Acclaim" width="128" height="64" style="left:0;top:0"><img src="/assets/ui/nhn_logo.png" alt="NHN" width="128" height="64" style="left:128px;top:0"><img src="/assets/ui/nlog_logo.png" alt="N-Log Soft" width="128" height="128" style="left:671px;top:471px"></div></div></div>
+  </main>
+  <footer><span id="connection-status">Loading…</span><a id="register-link" href="/register">Create Account</a><span id="mod-footer-slot" class="mod-footer-slot"></span><button id="fullscreen-toggle" type="button">Fullscreen</button><button id="audio-toggle" type="button">Sound on</button><label class="audio-volume"><span>Vol</span><input id="audio-volume" type="range" min="0" max="100" step="1" value="100" aria-label="Master volume"></label><label class="audio-blur-mute"><input id="audio-mute-blur" type="checkbox"><span>Mute unfocused</span></label></footer>
+  <div id="mod-overlay-root" class="mod-overlay-root" hidden></div>
+  <script type="module" src="/src/client.js"></script>
+</body></html>
